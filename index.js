@@ -1,6 +1,6 @@
 function add(a,b){
-    diff =a-b
-    return diff
+    sum =a+b
+    return sum
 }
 
 add(2,5)
