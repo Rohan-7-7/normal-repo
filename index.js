@@ -13,8 +13,14 @@ function sub(a,b){
     return a-b
 }
 
+function mul(a,b){
+    product=a*b
+    return product
+}
+
 add(2,5)
 add(4,5)
 add(10,5)
 add(5,10)
 sub(6,10)
+mul(7,8)
