@@ -14,6 +14,7 @@ function sub(a,b){
 }
 
 function mul(a,b){
+    if(a<0) throw new Error("A should be greater than 0");
     product=a*b
     return product
 }
